@@ -20,5 +20,7 @@ public class ProductsPage {
 
         // open cart page
         driver.findElement(cartIcon).click();
+
     }
+
 }

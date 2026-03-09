@@ -27,6 +27,9 @@ public class CheckoutPage {
         driver.findElement(postalCode).sendKeys("500001");
 
         driver.findElement(continueBtn).click();
+
         driver.findElement(finishBtn).click();
+
     }
+
 }

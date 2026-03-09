@@ -23,5 +23,7 @@ public class CheckoutTest extends BaseTest {
         cp.completeCheckout();
 
         Assert.assertTrue(driver.getPageSource().contains("Thank you for your order!"));
+
     }
+
 }
